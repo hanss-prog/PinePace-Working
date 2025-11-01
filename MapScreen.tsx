@@ -26,7 +26,7 @@ export default function MapScreen() {
   const [legendVisible, setLegendVisible] = useState(true);
   const mapRef = useRef<WebView>(null);
 
-  const ORS_API_KEY = "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6ImM4MzZhMDFiZDM1NjQxYzZiYWM4ZDgwYjcwYzI2MTQyIiwiaCI6Im11cm11cjY0In0=";
+  const ORS_API_KEY = "api here";
 
   useEffect(() => {
     (async () => {
@@ -273,3 +273,4 @@ const styles = StyleSheet.create({
   legendContent: { marginTop: 5 },
   legendText: { fontSize: 14, color: "#333", marginVertical: 2 },
 });
+
